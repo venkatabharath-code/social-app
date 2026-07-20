@@ -1,0 +1,64 @@
+.settings-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.settings-layout {
+  display: flex;
+  gap: 2rem;
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.settings-sidebar-wrapper {
+  width: 250px;
+  flex-shrink: 0;
+}
+
+.settings-content-wrapper {
+  flex-grow: 1;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  min-height: 400px;
+}
+
+
+.settings-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: var(--color-text);
+  color: var(--color-bg);
+  padding: 12px 24px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: var(--shadow-lg);
+  opacity: 0;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 1000;
+  font-weight: 500;
+}
+
+.settings-toast.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+.settings-toast-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #a4e5af;
+  color: #1a4f23;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+}

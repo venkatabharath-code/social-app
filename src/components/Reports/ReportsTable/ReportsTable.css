@@ -1,0 +1,175 @@
+/* ReportsTable component styles */
+
+.reports-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.reports-table thead tr {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.reports-table th {
+  padding: 13px 18px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  color: var(--color-blue);
+  text-transform: uppercase;
+  white-space: nowrap;
+  background-color: var(--color-surface);
+}
+
+.reports-table tbody tr {
+  border-bottom: 1px solid var(--color-divider);
+  transition: background-color 0.12s;
+}
+
+.reports-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.reports-table tbody tr:hover {
+  background-color: var(--color-surface-offset);
+}
+
+.reports-table td {
+  padding: 16px 18px;
+  vertical-align: middle;
+  color: var(--color-text);
+}
+
+/* ID column — bold white, not monospace */
+.report-id {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+/* Reason — plain text */
+.report-reason {
+  font-weight: 400;
+  white-space: nowrap;
+  color: var(--color-text);
+}
+
+/* Reporter / Target — plain text, not colored */
+.report-user {
+  color: var(--color-text);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+/* Date — muted gray */
+.report-date {
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+/* ── Pill badges ── */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Type pills — match screenshot solid tinted backgrounds */
+.type-post {
+  background-color: #1e3a5f;
+  color: #6baaee;
+}
+
+.type-comment {
+  background-color: #2a2a4a;
+  color: #8888cc;
+}
+
+.type-message {
+  background-color: #1a3a3a;
+  color: #4fa8a8;
+}
+
+.type-profile {
+  background-color: #25303d;
+  color: #6a9ab8;
+}
+
+/* Severity pills — match screenshot */
+.severity-high {
+  background-color: #4a1a3a;
+  color: #dd77bb;
+}
+
+.severity-medium {
+  background-color: #3a2a18;
+  color: #bb8855;
+}
+
+.severity-low {
+  background-color: var(--color-surface-dynamic);
+  color: var(--color-text-muted);
+}
+
+/* Status pills — match screenshot */
+.status-pending {
+  background-color: #3a2510;
+  color: #c08040;
+}
+
+.status-resolved {
+  background-color: #1a3a20;
+  color: #5ab870;
+}
+
+.status-escalated {
+  background-color: #3a1a3a;
+  color: #bb66bb;
+}
+
+/* ── Action buttons — bare icon buttons, no border box ── */
+.action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: var(--color-text-faint);
+  cursor: pointer;
+  padding: 2px;
+  transition: color 0.15s;
+}
+
+.action-btn:hover {
+  color: var(--color-text);
+}
+
+/* Empty state */
+.no-results {
+  text-align: center;
+  padding: 48px 16px;
+  color: var(--color-text-muted);
+  font-size: 14px;
+}

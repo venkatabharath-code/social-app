@@ -1,0 +1,57 @@
+/* Reports container layout styles */
+
+.reports-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.reports-body {
+  flex: 1;
+  padding: 24px 28px 48px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reports-table-section {
+  flex: 1;
+}
+
+/* Toast Notification */
+.reports-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: #ccc; /* Match light gray background */
+  color: #1a1a1a; /* Dark text */
+  padding: 12px 20px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: var(--shadow-lg);
+  opacity: 0;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 1000;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.reports-toast.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+.reports-toast-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #65a30d; /* Match green icon color */
+  width: auto;
+  height: auto;
+  flex-shrink: 0;
+}
